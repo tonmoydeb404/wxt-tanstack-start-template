@@ -1,0 +1,8 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+# pnpm 10+/11 blocks dependency build scripts unless allowed here.
+allowBuilds:
+  esbuild: true
+  sharp: true

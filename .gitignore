@@ -1,0 +1,39 @@
+# Dependencies
+node_modules
+
+# Env files (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist
+.output
+.wxt
+.nitro
+.tanstack
+.vinxi
+
+# Turbo / caches
+.turbo
+coverage
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editors / OS
+.DS_Store
+.idea
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Local agent state
+.agents
+
+# Signing keys (never commit)
+.keys/
+*.pem

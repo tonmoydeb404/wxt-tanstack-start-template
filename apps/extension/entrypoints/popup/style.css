@@ -1,0 +1,7 @@
+@import "@workspace/ui/globals.css";
+
+html,
+body {
+  width: 360px;
+  min-height: 200px;
+}
